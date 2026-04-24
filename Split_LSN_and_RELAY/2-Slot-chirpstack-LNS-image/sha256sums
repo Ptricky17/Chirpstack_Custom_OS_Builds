@@ -1,0 +1,10 @@
+657e25f9da8317c051053a14c1d30a334c3dd3d4dd2b0a5af027b2c07a9eadb9 *chirpstack-gateway-os-4.10.1-full-bcm27xx-bcm2712-rpi-5-squashfs-factory.img.gz
+a6abec5ea963160bc9351923b0f00f73a09ce8a260123b9cafcce4ff1b231160 *chirpstack-gateway-os-4.10.1-full-bcm27xx-bcm2712-rpi-5-squashfs-sysupgrade.img.gz
+a96283070e5256115a8c59ef5592635959041780bb2db63810437d1b05dfaccd *chirpstack-gateway-os-4.10.1-full-bcm27xx-bcm2712-rpi-5.manifest
+6c3d79baf43208f3a10f8cf9ec5ac556f75af6d265b1f399f0fa7d16154e271b *chirpstack-gateway-os-relay-4.10.1-full-bcm27xx-bcm2712-rpi-5-squashfs-factory.img.gz
+fb85f729f705426b0c3191f7cbf25948d3d106e502d8dc123c743a8842333859 *chirpstack-gateway-os-relay-4.10.1-full-bcm27xx-bcm2712-rpi-5-squashfs-sysupgrade.img.gz
+a96283070e5256115a8c59ef5592635959041780bb2db63810437d1b05dfaccd *chirpstack-gateway-os-relay-4.10.1-full-bcm27xx-bcm2712-rpi-5.manifest
+4648f47ce7613917ddb00d4a1a7aa8cbf19890c7e081e317983dca0ad0d6ab55 *config.buildinfo
+58ca35ad1c368616c0bdff3cc6cad505f4906bbbc01acabf61fa2d362d0f41d6 *feeds.buildinfo
+31d74adab37802090df18cfc755764573a844ed6f6243cf924539f6d96ad0d54 *profiles.json
+b765114e0f57c1d6d4945764cdf430c941417fac46387f55f1cbeb85cdfb7ae7 *version.buildinfo

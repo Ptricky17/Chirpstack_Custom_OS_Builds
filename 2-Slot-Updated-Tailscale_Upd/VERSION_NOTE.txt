@@ -1,0 +1,5 @@
+VERSION NOTE:
+
+This was the version used in the April 14, 2026 first test run at Christensen Developments Elder Care Facility in Westmount.
+
+As of April 14 this was the latest stable build.
