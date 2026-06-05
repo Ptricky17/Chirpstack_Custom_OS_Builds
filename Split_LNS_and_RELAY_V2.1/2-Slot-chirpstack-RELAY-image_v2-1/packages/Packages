@@ -1,0 +1,1112 @@
+Package: base-files
+Version: 1668~d9c5716d1d
+Depends: libc, netifd, jsonfilter, usign, openwrt-keyring, fstools, fwtool, procd, procd-seccomp, busybox
+License: GPL-2.0
+Section: base
+URL: http://openwrt.org/
+Architecture: aarch64_cortex-a76
+Installed-Size: 266240
+Filename: base-files_1668~d9c5716d1d_aarch64_cortex-a76.ipk
+Size: 51020
+SHA256sum: c2b6b1ba89c2cd40a4bc435c924fcd611f1310725201b4a60021d8135e255b3f
+Description:  This package contains a base filesystem and system scripts for OpenWrt.
+
+Package: bcm27xx-gpu-fw
+Version: 2025.04.30-r1
+Depends: libc
+Section: boot
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: bcm27xx-gpu-fw_2025.04.30-r1_aarch64_cortex-a76.ipk
+Size: 793
+SHA256sum: 50b736d45a5fd03aea8d2cafb1eceb29a6b1a48acc586d696c8afa11bfc7ab1e
+Description:  GPU and kernel boot firmware for bcm27xx.
+
+Package: bcm27xx-utils
+Version: 2025.03.14-r1
+Depends: libc, libfdt
+Provides: bcm27xx-userland
+License: BSD-3-Clause
+Section: utils
+Architecture: aarch64_cortex-a76
+Installed-Size: 696320
+Filename: bcm27xx-utils_2025.03.14-r1_aarch64_cortex-a76.ipk
+Size: 133777
+SHA256sum: 9af0ecffe2b0f8b527e9a07c649da38375b5f6ab3d711e34ac27a116a6e346f2
+Description:  BCM27xx scripts and simple applications.
+ Replaces bcm27xx-userland scripts and applications.
+
+Package: block-mount
+Version: 2024.07.14~408c2cc4-r1
+Depends: libc, ubox, libubox20240329, libuci20250120, libblobmsg-json20240329, libjson-c5
+License: GPL-2.0
+Section: base
+Architecture: aarch64_cortex-a76
+Installed-Size: 153600
+Filename: block-mount_2024.07.14~408c2cc4-r1_aarch64_cortex-a76.ipk
+Size: 26090
+SHA256sum: adbfb9ccbada2247ba4678b7fbce36ba09395e9cfa6122f971a79851567ac2dd
+Description:  Block device mounting and checking
+
+Package: blockd
+Version: 2024.07.14~408c2cc4-r1
+Depends: libc, block-mount, fstools, libubus20250102, kmod-fs-autofs4, libblobmsg-json20240329, libjson-c5
+License: GPL-2.0
+Section: base
+Architecture: aarch64_cortex-a76
+Installed-Size: 71680
+Filename: blockd_2024.07.14~408c2cc4-r1_aarch64_cortex-a76.ipk
+Size: 7896
+SHA256sum: b1e74bc94fcd805b3008b2a990dea1bf37b1160b93f0eb5611ddfaca244140c4
+Description:  Block device automounting
+
+Package: dropbear
+Version: 2024.86-r2
+Depends: libc
+Alternatives: 100:/usr/bin/ssh-keygen:/usr/sbin/dropbear, 100:/usr/bin/scp:/usr/sbin/dropbear, 100:/usr/bin/ssh:/usr/sbin/dropbear
+License: MIT
+Section: net
+URL: https://matt.ucc.asn.au/dropbear/
+CPE-ID: cpe:/a:dropbear_ssh_project:dropbear_ssh
+Architecture: aarch64_cortex-a76
+Installed-Size: 296960
+Filename: dropbear_2024.86-r2_aarch64_cortex-a76.ipk
+Size: 112492
+SHA256sum: da9e3b6261c0cb1a1ed8e90e70b644a7478b7018b88db97d005cf5b86814d169
+Description:  A small SSH2 server/client designed for small memory environments.
+
+Package: fstools
+Version: 2024.07.14~408c2cc4-r1
+Depends: libc, ubox
+License: GPL-2.0
+Section: base
+Architecture: aarch64_cortex-a76
+Installed-Size: 204800
+Filename: fstools_2024.07.14~408c2cc4-r1_aarch64_cortex-a76.ipk
+Size: 22035
+SHA256sum: ffaa45a3e2205b7640aff6894ef92d96436f5b5c5b4dc5409cf4d20ed22ed284
+Description:  OpenWrt filesystem tools
+
+Package: fwtool
+Version: 2019.11.12~8f7fe925-r1
+Depends: libc
+License: GPL-2.0
+Section: utils
+Architecture: aarch64_cortex-a76
+Installed-Size: 71680
+Filename: fwtool_2019.11.12~8f7fe925-r1_aarch64_cortex-a76.ipk
+Size: 5061
+SHA256sum: d6c16dd573d0926bae5b5ff91048a187b0ae9cae5870f5c0faee72b4361513d4
+Description:  Utility for appending and extracting firmware metadata and signatures
+
+Package: kmod-brcmfmac
+Version: 6.6.119.6.12.61-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-cfg80211, kmod-brcmutil, kmod-mmc, kmod-usb-core, brcmfmac-firmware-usb
+License: GPL-2.0-only
+Section: kernel
+URL: https://wireless.wiki.kernel.org/en/users/drivers/brcm80211
+Architecture: aarch64_cortex-a76
+Installed-Size: 481280
+Filename: kmod-brcmfmac_6.6.119.6.12.61-r1_aarch64_cortex-a76.ipk
+Size: 150906
+SHA256sum: 714fb7854510ee05d4108c60f540e8caa453e73cc58a632b59c03972e7851d04
+Description:  Kernel module for Broadcom IEEE802.11n USB Wireless cards
+
+Package: kmod-brcmutil
+Version: 6.6.119.6.12.61-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+URL: https://wireless.wiki.kernel.org/en/users/drivers/brcm80211
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-brcmutil_6.6.119.6.12.61-r1_aarch64_cortex-a76.ipk
+Size: 5323
+SHA256sum: 4af4909444ed518d304fa9cb1b928b59e7a3de690df9a1ca61b31861e61de6e1
+Description:  This module contains some common parts needed by Broadcom Wireless drivers brcmsmac and brcmfmac.
+
+Package: kmod-cfg80211
+Version: 6.6.119.6.12.61-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), iw, iwinfo, wifi-scripts, wireless-regdb
+License: GPL-2.0-only
+Section: kernel
+URL: https://wireless.wiki.kernel.org/
+Architecture: aarch64_cortex-a76
+Installed-Size: 542720
+Filename: kmod-cfg80211_6.6.119.6.12.61-r1_aarch64_cortex-a76.ipk
+Size: 183836
+SHA256sum: 9005fccb9571ca5c79344a4ebdd60e30308bd3394c06190007ef381986de965e
+Description:  cfg80211 is the Linux wireless LAN (802.11) configuration API.
+
+Package: kmod-crypto-crc32c
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-crypto-hash
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-crypto-crc32c_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 1014
+SHA256sum: e8ba8c18da37d3e22543983b5b8c02132c961496435fb011d11761ca6065cbdf
+Description:  CRC32c CRC module
+
+Package: kmod-crypto-hash
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-crypto-hash_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 1010
+SHA256sum: ca8ee50a9fd38be6d88b7e1f964d4977ad8259168c96855bb0194a6b6227e891
+Description:  CryptoAPI hash support
+
+Package: kmod-crypto-lib-chacha20
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 30720
+Filename: kmod-crypto-lib-chacha20_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 6542
+SHA256sum: 5ae21f81a613503c307320c806943bb6224f412de8bcb26fb3b7d535cda50d16
+Description:  ChaCha library interface
+
+Package: kmod-crypto-lib-chacha20poly1305
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-crypto-lib-chacha20, kmod-crypto-lib-poly1305
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-crypto-lib-chacha20poly1305_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 4387
+SHA256sum: 7cb679d19fc5df7c6117157596defee4a6debe2aaaa8cb5d48596161743a0969
+Description:  ChaCha20-Poly1305 AEAD support (8-byte nonce library version)
+
+Package: kmod-crypto-lib-curve25519
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 40960
+Filename: kmod-crypto-lib-curve25519_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 19601
+SHA256sum: 86f9225afa44c7fa535c5017b1ca0fa945398171022adbad0c6cd05198119698
+Description:  Curve25519 scalar multiplication library
+
+Package: kmod-crypto-lib-poly1305
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-crypto-hash
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-crypto-lib-poly1305_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 5774
+SHA256sum: 6f54805e95fd5a315ac8ba89a1c422ccaf89118b432dc5372a8f96c6e0ec258c
+Description:  Poly1305 library interface
+
+Package: kmod-fs-autofs4
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 61440
+Filename: kmod-fs-autofs4_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 17395
+SHA256sum: 4a9d264e44503ebcc192e9f2e4c35e8dba3af403db30b3dc9bc072bcb491e8ea
+Description:  Kernel module for AutoFS4 support
+
+Package: kmod-fs-vfat
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nls-base, kmod-nls-cp437, kmod-nls-iso8859-1, kmod-nls-utf8
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 143360
+Filename: kmod-fs-vfat_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 47200
+SHA256sum: 99bb3cea48c81fd078e888f557adc012439f287449e2a7dbf7a699831d35d4df
+Description:  Kernel module for VFAT filesystem support
+
+Package: kmod-hid-generic
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-hid
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-hid-generic_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 2240
+SHA256sum: 778959091d3fc9d728c61875590d86a1dae7f0509c7848369d41273715122328
+Description:  Generic HID device support
+
+Package: kmod-hid
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-input-core, kmod-input-evdev
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 194560
+Filename: kmod-hid_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 54478
+SHA256sum: a1ac36094c81e8d6af310ca8366725c7d49e143ea16177ada938a78435492062
+Description:  Kernel modules for HID devices
+
+Package: kmod-hwmon-core
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-hwmon-core_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 874
+SHA256sum: 3e81d7c706b0abbb6471d453f3733652f2568690172f05afa47d611cd6e1b1c3
+Description:  Kernel modules for hardware monitoring
+
+Package: kmod-i2c-algo-bit
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-i2c-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-i2c-algo-bit_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 4724
+SHA256sum: ebaec4a36e7251426d1d4692794303a1b6c6502210749da319d50f59a7fc69b5
+Description:  Kernel modules for I2C bit-banging interfaces
+
+Package: kmod-i2c-bcm2835
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-i2c-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 30720
+Filename: kmod-i2c-bcm2835_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 6300
+SHA256sum: bcfbc15e738a7c8c96a83a5332981a62624a24bc023f21fd2eb5593c916b09d7
+Description:  This package contains the Broadcom 2835 I2C master controller driver
+
+Package: kmod-i2c-brcmstb
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-i2c-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-i2c-brcmstb_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 4906
+SHA256sum: 0abe059b6b0815b688ac97fd07b7c7895c009dd764d6c8107a8ab659bdd59125
+Description:  This package contains the BRCM Settop/DSL I2C master controller driver
+
+Package: kmod-i2c-core
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 30720
+Filename: kmod-i2c-core_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 6622
+SHA256sum: 1a50da7a280f8e557b046be3c9ca14fc549accf928ab9ca6e92f49c5de9658b5
+Description:  Kernel modules for I2C support
+
+Package: kmod-i2c-designware-core
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-i2c-core, kmod-regmap-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 40960
+Filename: kmod-i2c-designware-core_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 10394
+SHA256sum: ddb1479b9c4d3c8a759cde30ef4dc12be7917312f87d0fdb18b0caa284e67dc5
+Description:  Synopsys DesignWare I2C core
+
+Package: kmod-i2c-designware-platform
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-i2c-designware-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-i2c-designware-platform_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 4286
+SHA256sum: 1bbfe9b975ad54338f12cf3af8bca6cbfd95eae610d3744e29042d390ee418a6
+Description:  Support for Synopsys DesignWare I2C Platform controller. Only master mode
+ is supported.
+
+Package: kmod-i2c-gpio
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-i2c-algo-bit
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-i2c-gpio_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 3836
+SHA256sum: dae1c373cfde5d4b5d6e09191ba8a442a3047173f9284fc58dbb81102222af79
+Description:  Kernel modules for a very simple bitbanging I2C driver utilizing the
+ arch-neutral GPIO API to control the SCL and SDA lines.
+
+Package: kmod-input-core
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-input-core_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 876
+SHA256sum: 88c5d8237fb9d39ae28daa49da257e3a108509e8a40e26eb40a045eb88e4d10d
+Description:  Kernel modules for support of input device
+
+Package: kmod-input-evdev
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-input-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 40960
+Filename: kmod-input-evdev_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 10967
+SHA256sum: c0be9e82de8507234bc9b8c55b75015eed73816db62954e3af96fe4fc9fe42ee
+Description:  Kernel modules for support of input device events
+
+Package: kmod-lib-crc-ccitt
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-lib-crc-ccitt_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 3053
+SHA256sum: 1bffb02f43b8558c0046fcab0cfa93dcfb55e17fc680e38cf746a49404a16d9e
+Description:  Kernel module for CRC-CCITT support
+
+Package: kmod-lib-crc32c
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-crypto-crc32c
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-lib-crc32c_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 2255
+SHA256sum: b450fc0c261cff60b68cfa7aaf6accb93e7741fee9688509ebf191fa071e9c08
+Description:  Kernel module for CRC32 support
+
+Package: kmod-mmc
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-mmc_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 999
+SHA256sum: 56165f08413423e314b8d9cdbd49be905ddf65560a1b91197e55ec4ca7aaab12
+Description:  Kernel support for MMC/SD cards
+
+Package: kmod-mux-core
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-mux-core_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 872
+SHA256sum: a7254b22cb61ddb3d63e7e398eb6e98408a0bd2c125a70428f122e963bdc9b28
+Description:  Kernel module for multiplexer support
+
+Package: kmod-nf-conntrack6
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nf-conntrack
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-nf-conntrack6_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 877
+SHA256sum: ca0afd914b2ee82118baed7c1c4d8edb8e12a72301ca38b9e9a7de42e474c19f
+Description:  Netfilter IPv6 connection tracking
+
+Package: kmod-nf-conntrack
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 184320
+Filename: kmod-nf-conntrack_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 53197
+SHA256sum: e369f17a48d92db119a8403cbbebbd7a81a0e061d447b29c11b46e190288e9f7
+Description:  Netfilter connection tracking
+
+Package: kmod-nf-flow
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nf-conntrack
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 51200
+Filename: kmod-nf-flow_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 16672
+SHA256sum: 397cd15a796eec204cafefe21f2bad733e7b73e5755c528aad145e3587854f21
+Description:  Netfilter flowtable support
+
+Package: kmod-nf-log6
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nf-log
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-nf-log6_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 870
+SHA256sum: c4d38b137825bbb9187489d47a4f49cb73a24c8e38d16e152220703140263f17
+Description:  Netfilter IPV6 Logging
+
+Package: kmod-nf-log
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 40960
+Filename: kmod-nf-log_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 8699
+SHA256sum: 63f987091dff80e09da5283dd958b86334bbe8f93967d114d85ff113393eaa30
+Description:  Netfilter Logging
+
+Package: kmod-nf-nat
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nf-conntrack
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 51200
+Filename: kmod-nf-nat_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 15822
+SHA256sum: 0fc56a89531eedc1619bce250ba8df02b13be731674af7eb514829044b6472d1
+Description:  Netfilter NAT
+
+Package: kmod-nf-reject6
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-nf-reject6_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 4875
+SHA256sum: 294db0ad869b34e469123637b549b7072af01c65e5fa643d70fb0ca8a70a8468
+Description:  Netfilter IPv6 reject support
+
+Package: kmod-nf-reject
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-nf-reject_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 4465
+SHA256sum: a32136c9f464612895b2316d71223e9cf660db9a640182c2da1803f5aa1b338b
+Description:  Netfilter IPv4 reject support
+
+Package: kmod-nfnetlink
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 30720
+Filename: kmod-nfnetlink_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 6207
+SHA256sum: 321d04544e5775cb4b918f4d46529534c58919ccf1107f3281635a13a6bfa928
+Description:  Kernel modules support for a netlink-based userspace interface
+
+Package: kmod-nft-core
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nfnetlink, kmod-nf-reject, kmod-nf-reject6, kmod-nf-conntrack6, kmod-nf-nat, kmod-nf-log, kmod-nf-log6, kmod-lib-crc32c
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 399360
+Filename: kmod-nft-core_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 129935
+SHA256sum: cbf868bc8a049605d9f7e360b88869009e5abe331c8cc90966a3114fb590eea6
+Description:  Kernel module support for nftables
+
+Package: kmod-nft-fib
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nft-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 40960
+Filename: kmod-nft-fib_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 7239
+SHA256sum: cbcb20790d91031f3d12954338f8050ce81b4225a5a75e1801acc14fff522d4d
+Description:  Netfilter nf_tables fib support
+
+Package: kmod-nft-nat
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nft-core, kmod-nf-nat
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 30720
+Filename: kmod-nft-nat_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 5687
+SHA256sum: bd853b039cf6cc6cf0ee2bce24c5d3e235d9501444df8b0802181637a74ff255
+Description:  Netfilter nf_tables NAT support
+
+Package: kmod-nft-offload
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nf-flow, kmod-nft-nat
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 30720
+Filename: kmod-nft-offload_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 5925
+SHA256sum: 11aadc22a2c4a30d21f432a4eec66cee35e35ad5f0cdbf71533f376280a24bc8
+Description:  Netfilter nf_tables routing/NAT offload support
+
+Package: kmod-nls-base
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-nls-base_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 882
+SHA256sum: 07209bb1cd6baaa08ae374743e1d45ba3d6d7f1ef9d0132ff9d8b1dece61910e
+Description:  Kernel module for NLS (Native Language Support)
+
+Package: kmod-nls-cp437
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nls-base
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-nls-cp437_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 3173
+SHA256sum: f56f8ed70722eab5c51857952bad21b7eb1a8f60708009a2e4d7d32fe43bd61d
+Description:  Kernel module for NLS Codepage 437 (United States, Canada)
+
+Package: kmod-nls-iso8859-1
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nls-base
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-nls-iso8859-1_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 2829
+SHA256sum: 4e1790a3f7ac59b492830c1ba0d11d2b125ec7d3fb57f8c4028b7dacc0cc87f4
+Description:  Kernel module for NLS ISO 8859-1 (Latin 1)
+
+Package: kmod-nls-utf8
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nls-base
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-nls-utf8_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 2107
+SHA256sum: 745b4107aa9e0c3ea4dd5c07875cfdffa2d1df8273ac7bf7354b36dad6909f92
+Description:  Kernel module for NLS UTF-8
+
+Package: kmod-ppp
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-lib-crc-ccitt, kmod-slhc
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 102400
+Filename: kmod-ppp_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 29381
+SHA256sum: 8360059c2d2cb5b922245b0cd05b8bb257ec4eca35fbda45be15e2a01d612730
+Description:  Kernel modules for PPP support
+
+Package: kmod-pppoe
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-ppp, kmod-pppox
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 30720
+Filename: kmod-pppoe_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 9059
+SHA256sum: 5d6e8b2edc11e3877a6728a413a48335c88f70289e1a476a6d15ba3f5b055813
+Description:  Kernel module for PPPoE (PPP over Ethernet) support
+
+Package: kmod-pppox
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-ppp
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-pppox_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 3053
+SHA256sum: 3052e83a9570bc2d338ef5229c6b73646432ee5f5c2c45e147f7bc1b6d3a7cbd
+Description:  Kernel helper module for PPPoE and PPTP support
+
+Package: kmod-regmap-core
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-regmap-core_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 868
+SHA256sum: f1d2d602b67658b0ed6d482726e73d851af3372db6b46fda39563b8d0a7b14b9
+Description:  Generic register map support
+
+Package: kmod-slhc
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-lib-crc-ccitt
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-slhc_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 4619
+SHA256sum: 868b31e3f5d7f9ca01f20f5c7642bd37e380a339931b1a9dd363d3a3f2f787f1
+Description:  Serial Line Header Compression
+
+Package: kmod-sound-arm-bcm2835
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-sound-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 40960
+Filename: kmod-sound-arm-bcm2835_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 9321
+SHA256sum: ca4d937afd3a9d3a34b84d02bfaeb91f027d455f44449b0e9f133d9b30a85154
+Description:  This package contains the BCM2835 ALSA pcm card driver
+
+Package: kmod-sound-core
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-input-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 552960
+Filename: kmod-sound-core_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 172384
+SHA256sum: 8a0d877e1a95481aef3d2b125e98543973aa9bc14b8ea2f9e5099affcf4d5fa6
+Description:  Kernel modules for sound support
+
+Package: kmod-spi-bcm2835
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 30720
+Filename: kmod-spi-bcm2835_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 8019
+SHA256sum: 998371163880642a146b4adfdfd2fcf921ec6976ec956d8d99a6cf7c86fc06e0
+Description:  This package contains the Broadcom 2835 SPI master controller driver
+
+Package: kmod-spi-bitbang
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-spi-bitbang_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 3542
+SHA256sum: a7216e6f07f61e900b9c0730d34239129409ebf4a9e86ab54930187666387249
+Description:  This package contains the SPI bitbanging library
+
+Package: kmod-spi-dev
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 40960
+Filename: kmod-spi-dev_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 7860
+SHA256sum: 66cb8172f5052c3023b05905137bc2def33b0ad03429cf162ce62acb826dda9e
+Description:  This package contains the user mode SPI device driver
+
+Package: kmod-spi-dw-mmio
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-spi-dw
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-spi-dw-mmio_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 981
+SHA256sum: 3a8a49fc6f29e23ae610603cf073834ae4be882c785754d5b91d8a6ffdd572a3
+Description:  This package contains the DesignWare SPI MMIO driver.
+
+Package: kmod-spi-dw
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-spi-dw_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 964
+SHA256sum: f36c6b10b6bf9e21b30e0838b304a697caa11243e8a347000a81468a5249a348
+Description:  This package contains the DesignWare SPI core driver.
+
+Package: kmod-spi-gpio
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-spi-bitbang
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 30720
+Filename: kmod-spi-gpio_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 4652
+SHA256sum: 45e77f71a2f68cd61866549686e816247e2bdec772addb9399780c3609d68342
+Description:  This package contains the GPIO-based bitbanging SPI Master
+
+Package: kmod-thermal
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-hwmon-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-thermal_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 949
+SHA256sum: 91feccf83c43c981856f6ce9073b8015f48262a0f8120196d3af2be1ea9c846b
+Description:  Thermal driver offers a generic mechanism for thermal management.
+ Usually it's made up of one or more thermal zone and cooling device.
+
+Package: kmod-tun
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 81920
+Filename: kmod-tun_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 26854
+SHA256sum: 4ea028215aab13eba627a1b8c1ae4fa1368659b7d13e155123f4ad342e5f6e99
+Description:  Kernel support for the TUN/TAP tunneling device
+
+Package: kmod-udptunnel4
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 30720
+Filename: kmod-udptunnel4_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 8937
+SHA256sum: 43bae20889ccf305e56a4125f12f2b7365397f67263ce78a541a8d551ff806f4
+Description:  IPv4 UDP tunneling support
+
+Package: kmod-udptunnel6
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1)
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-udptunnel6_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 2909
+SHA256sum: 61968a80f568dcf6fb159f17a14ea78a91ba7fb03637d0f77d121f39bc8143f4
+Description:  IPv6 UDP tunneling support
+
+Package: kmod-usb-acm
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-usb-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 40960
+Filename: kmod-usb-acm_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 12236
+SHA256sum: 55584c402ad6d327e9bbb8e208a1a1c3369e13c77e377b6ffa6b96aa51125e45
+Description:  Kernel support for USB ACM devices (modems/isdn controllers)
+
+Package: kmod-usb-core
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-nls-base
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-usb-core_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 1004
+SHA256sum: 8ab28a679b7ef3c573351a2ad8e88b3a212fbcb8685835d7343017551483f55c
+Description:  Kernel support for USB
+
+Package: kmod-usb-dwc2
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-usb-gadget, kmod-usb-roles, kmod-usb-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 286720
+Filename: kmod-usb-dwc2_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 85731
+SHA256sum: 519490abffda51bd690625bd453e1590082eb1cd7486523623723ceae5d14cc6
+Description:  This driver provides USB Device Controller support for the
+ Synopsys DesignWare USB OTG Core
+
+Package: kmod-usb-gadget
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-usb-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: kmod-usb-gadget_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 1016
+SHA256sum: cad7c565c63045b06e1cf3da61a3a19a3641da70b3e2db5aaed2701d5654edb9
+Description:  Kernel support for USB Gadget mode
+
+Package: kmod-usb-hid
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-hid, kmod-hid-generic, kmod-input-evdev, kmod-usb-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 61440
+Filename: kmod-usb-hid_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 18588
+SHA256sum: 2ec890e9f4f955149dfa33b04ec30828a66010c09ac67a344f7db21cd805d5d4
+Description:  Kernel support for USB HID devices such as keyboards and mice
+
+Package: kmod-usb-roles
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-usb-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 20480
+Filename: kmod-usb-roles_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 4329
+SHA256sum: 257a6ead609245851418e37aa3aaa9e511cdf58c5b4a8aa0fd2c1a42fef7ca97
+Description:  Support for USB Role Switch
+
+Package: kmod-usb-serial-ftdi
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-usb-serial
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 61440
+Filename: kmod-usb-serial-ftdi_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 13524
+SHA256sum: 994a4041e4e313e1fa76e56f5359b1ae891e5154d449e96dd1a63948ebdd561d
+Description:  Kernel support for FTDI USB-to-Serial converters
+
+Package: kmod-usb-serial
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-usb-core
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 61440
+Filename: kmod-usb-serial_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 15492
+SHA256sum: 62c7e3626a91a28768019d59007311413ec7fdaeac23380b3d803d5b1aca058e
+Description:  Kernel support for USB-to-Serial converters
+
+Package: kmod-wireguard
+Version: 6.6.119-r1
+Depends: kernel (=6.6.119~b8e51f0652abd37e62ae03bb05046f03-r1), kmod-crypto-lib-chacha20poly1305, kmod-crypto-lib-curve25519, kmod-udptunnel4, kmod-udptunnel6
+License: GPL-2.0-only
+Section: kernel
+CPE-ID: cpe:/o:linux:linux_kernel
+Architecture: aarch64_cortex-a76
+Installed-Size: 112640
+Filename: kmod-wireguard_6.6.119-r1_aarch64_cortex-a76.ipk
+Size: 36908
+SHA256sum: 0618ea508298001f21b4c960dc8bbcb8e979205cba7d640a1e833a60c66200c0
+Description:  WireGuard is a novel VPN that runs inside the Linux Kernel and utilizes
+ state-of-the-art cryptography. It aims to be faster, simpler, leaner, and
+ more useful than IPSec, while avoiding the massive headache. It intends to
+ be considerably more performant than OpenVPN.  WireGuard is designed as a
+ general purpose VPN for running on embedded interfaces and super computers
+ alike, fit for many different circumstances. It uses UDP.
+
+Package: libatomic1
+Version: 13.3.0-r4
+Depends: libgcc1
+Provides: libatomic
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://gcc.gnu.org/
+ABIVersion: 1
+Status: unknown hold not-installed
+Essential: yes
+Architecture: aarch64_cortex-a76
+Installed-Size: 71680
+Filename: libatomic1_13.3.0-r4_aarch64_cortex-a76.ipk
+Size: 8086
+SHA256sum: a7c09b3a44182c255d346b805e05480736ae27709489b421c7f58b8ab9ae7b45
+Description:  Atomic support library
+
+Package: libgcc1
+Version: 13.3.0-r4
+Provides: libgcc
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://gcc.gnu.org/
+ABIVersion: 1
+Status: unknown hold not-installed
+Essential: yes
+Architecture: aarch64_cortex-a76
+Installed-Size: 143360
+Filename: libgcc1_13.3.0-r4_aarch64_cortex-a76.ipk
+Size: 41385
+SHA256sum: ca0ee89971bddeab5c5df8fac35915b6e0f6b1c3b7f316fbe896484181c04cb5
+Description:  GCC support library
+
+Package: libpthread
+Version: 1.2.5-r4
+Depends: libgcc1
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Status: unknown hold not-installed
+Essential: yes
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: libpthread_1.2.5-r4_aarch64_cortex-a76.ipk
+Size: 914
+SHA256sum: 654ee22f70e297826a73797310f72b032590e7225f5cefc64517647b5445b726
+Description:  POSIX thread library
+
+Package: librt
+Version: 1.2.5-r4
+Depends: libpthread
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://www.musl-libc.org/
+Status: unknown hold not-installed
+Essential: yes
+Architecture: aarch64_cortex-a76
+Installed-Size: 10240
+Filename: librt_1.2.5-r4_aarch64_cortex-a76.ipk
+Size: 929
+SHA256sum: d537da0a662f46129919d0b8b2f9bdc6d8723ee71689c1f3628f82e56ede04f0
+Description:  POSIX.1b RealTime extension library
+
+Package: libstdcpp6
+Version: 13.3.0-r4
+Provides: libstdcpp
+License: GPL-3.0-with-GCC-exception
+Section: libs
+URL: http://gcc.gnu.org/
+ABIVersion: 6
+Status: unknown hold not-installed
+Essential: yes
+Architecture: aarch64_cortex-a76
+Installed-Size: 2109440
+Filename: libstdcpp6_13.3.0-r4_aarch64_cortex-a76.ipk
+Size: 653682
+SHA256sum: 06e029f305e7a660d4f7abb74ee334689ff24b33640661af8a24ba8f8ff0e2f3
+Description:  GNU Standard C++ Library v3
+
+Package: mtd
+Version: 26
+Depends: libc, libubox20240329
+License: GPL-2.0+
+Section: utils
+Architecture: aarch64_cortex-a76
+Installed-Size: 71680
+Filename: mtd_26_aarch64_cortex-a76.ipk
+Size: 11254
+SHA256sum: 3f584349586b372284d742e08b4c7a694cf86ac8f1cae5ebe214f6f9c10ea92a
+Description:  This package contains an utility useful to upgrade from other firmware or 
+ older OpenWrt releases.
+

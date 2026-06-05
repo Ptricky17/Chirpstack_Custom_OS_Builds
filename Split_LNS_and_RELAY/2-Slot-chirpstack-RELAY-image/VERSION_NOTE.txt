@@ -1,0 +1,7 @@
+VERSION NOTE: V1.0
+
+THIS IS THE RELAY GATEWAY IMAGE.  Only to be used on Relay Gateways.  Use the separate LNS version to host your Chirpstack server and connect tenants.
+
+This version was built on April 23, after forking the build config to generate separate image files for the Relay Gateways and the LNS.
+
+As of April 27 I have done extensive testing and tailscale is broken in this version, so please use the newer version (2.0) going forward.

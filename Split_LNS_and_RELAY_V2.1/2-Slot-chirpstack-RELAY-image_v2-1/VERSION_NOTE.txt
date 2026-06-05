@@ -1,0 +1,7 @@
+VERSION NOTE: V2.1
+
+THIS IS THE RELAY GATEWAY IMAGE.  Only to be used on Relay Gateways.  Use the separate LNS version to host your Chirpstack server and connect tenants.
+
+This version was built on May 12, after attempting to resolve the tailscale integration issues that were caused after forking.  A major issue was discovered in V2.0 where Tailscale not being authenticated would prevent the concentrator daemon from running so the gateway IDs would never populate until tailscale authentication had been completed.  This appears to be resolved now.
+
+As of May 12 this version is still undergoing testing.
